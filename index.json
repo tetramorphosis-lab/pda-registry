@@ -1,7 +1,7 @@
 {
   "name": "Wormhole",
   "description": "Wormhole — a curated StartOS storefront for private, operator-tested self-hosting.",
-  "generated_at": "2026-08-16T10:54:40Z",
+  "generated_at": "2026-09-28T15:52:25Z",
   "schema_version": 2,
   "curated_upstream": {
     "mode": "allowlist",
@@ -27,13 +27,14 @@
           "filebrowser",
           "jitsi",
           "ntfy",
+          "searxng",
           "simplex",
           "start9-pages",
           "synapse",
           "vaultwarden"
         ],
         "snapshot_path": "registry/upstream-snapshots/start9-official-package-get.json",
-        "snapshot_sha256": "f0f24f98267db5a070ec64aa5155db96ceec3ef831a7f9591b3f265d0a3d0cf3"
+        "snapshot_sha256": "b996cac09db0151003aad5eb91710ebfe753a0ca557d80fb1e7d5abafb3d55fb"
       }
     ]
   },
